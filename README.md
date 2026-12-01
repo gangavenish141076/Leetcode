@@ -85,6 +85,7 @@
 | [0049-group-anagrams](https://github.com/gangavenish141076/Leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/gangavenish141076/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/gangavenish141076/Leetcode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/gangavenish141076/Leetcode/tree/master/0290-word-pattern) |
 | [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/gangavenish141076/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## String
@@ -108,6 +109,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/gangavenish141076/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/gangavenish141076/Leetcode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
+| [0290-word-pattern](https://github.com/gangavenish141076/Leetcode/tree/master/0290-word-pattern) |
 ## Divide and Conquer
 |  |
 | ------- |
