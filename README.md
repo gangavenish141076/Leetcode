@@ -32,6 +32,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
 | [1089-duplicate-zeros](https://github.com/gangavenish141076/Leetcode/tree/master/1089-duplicate-zeros) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -49,6 +50,7 @@
 | [0179-largest-number](https://github.com/gangavenish141076/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## Math
 |  |
 | ------- |
@@ -70,6 +72,7 @@
 | [0001-two-sum](https://github.com/gangavenish141076/Leetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/gangavenish141076/Leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/gangavenish141076/Leetcode/tree/master/0049-group-anagrams) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## String
 |  |
 | ------- |
@@ -117,10 +120,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/gangavenish141076/Leetcode/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/gangavenish141076/Leetcode/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -150,6 +155,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
+| [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
 ## Enumeration
 |  |
 | ------- |
