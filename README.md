@@ -31,6 +31,7 @@
 | [0204-count-primes](https://github.com/gangavenish141076/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
+| [1089-duplicate-zeros](https://github.com/gangavenish141076/Leetcode/tree/master/1089-duplicate-zeros) |
 ## Backtracking
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/gangavenish141076/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/gangavenish141076/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/gangavenish141076/Leetcode/tree/master/0189-rotate-array) |
+| [1089-duplicate-zeros](https://github.com/gangavenish141076/Leetcode/tree/master/1089-duplicate-zeros) |
 ## Binary Search
 |  |
 | ------- |
