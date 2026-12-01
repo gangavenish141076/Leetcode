@@ -70,6 +70,7 @@
 | [0189-rotate-array](https://github.com/gangavenish141076/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gangavenish141076/Leetcode/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/gangavenish141076/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [1154-day-of-the-year](https://github.com/gangavenish141076/Leetcode/tree/master/1154-day-of-the-year) |
 ## Matrix
 |  |
 | ------- |
@@ -114,6 +115,7 @@
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/gangavenish141076/Leetcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/gangavenish141076/Leetcode/tree/master/0344-reverse-string) |
+| [1154-day-of-the-year](https://github.com/gangavenish141076/Leetcode/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/gangavenish141076/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Divide and Conquer
