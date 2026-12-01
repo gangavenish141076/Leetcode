@@ -72,6 +72,7 @@
 | [0189-rotate-array](https://github.com/gangavenish141076/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gangavenish141076/Leetcode/tree/master/0204-count-primes) |
 | [0241-different-ways-to-add-parentheses](https://github.com/gangavenish141076/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/gangavenish141076/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/gangavenish141076/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/gangavenish141076/Leetcode/tree/master/1154-day-of-the-year) |
 ## Matrix
@@ -125,6 +126,7 @@
 | [0318-maximum-product-of-word-lengths](https://github.com/gangavenish141076/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0344-reverse-string](https://github.com/gangavenish141076/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/gangavenish141076/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/gangavenish141076/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/gangavenish141076/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/gangavenish141076/Leetcode/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -191,6 +193,7 @@
 | [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/gangavenish141076/Leetcode/tree/master/0078-subsets) |
 | [0318-maximum-product-of-word-lengths](https://github.com/gangavenish141076/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/gangavenish141076/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Greedy
 |  |
 | ------- |
