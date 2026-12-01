@@ -33,6 +33,7 @@
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
 | [1089-duplicate-zeros](https://github.com/gangavenish141076/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1184-distance-between-bus-stops](https://github.com/gangavenish141076/Leetcode/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/gangavenish141076/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1598-crawler-log-folder](https://github.com/gangavenish141076/Leetcode/tree/master/1598-crawler-log-folder) |
@@ -88,6 +89,7 @@
 | [0242-valid-anagram](https://github.com/gangavenish141076/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/gangavenish141076/Leetcode/tree/master/0290-word-pattern) |
 | [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/gangavenish141076/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 ## String
 |  |
@@ -112,6 +114,7 @@
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/gangavenish141076/Leetcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/gangavenish141076/Leetcode/tree/master/0344-reverse-string) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/gangavenish141076/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Divide and Conquer
 |  |
@@ -199,6 +202,7 @@
 | ------- |
 | [0912-sort-an-array](https://github.com/gangavenish141076/Leetcode/tree/master/0912-sort-an-array) |
 | [1122-relative-sort-array](https://github.com/gangavenish141076/Leetcode/tree/master/1122-relative-sort-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Enumeration
 |  |
 | ------- |
