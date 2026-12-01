@@ -60,6 +60,7 @@
 | [0013-roman-to-integer](https://github.com/gangavenish141076/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/gangavenish141076/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/gangavenish141076/Leetcode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/gangavenish141076/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/gangavenish141076/Leetcode/tree/master/0204-count-primes) |
 ## Matrix
@@ -89,6 +90,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/gangavenish141076/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/gangavenish141076/Leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/gangavenish141076/Leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 | [0179-largest-number](https://github.com/gangavenish141076/Leetcode/tree/master/0179-largest-number) |
 ## Divide and Conquer
 |  |
@@ -129,6 +131,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/gangavenish141076/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/gangavenish141076/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 ## Quicksort
 |  |
 | ------- |
@@ -142,6 +145,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/gangavenish141076/Leetcode/tree/master/0078-subsets) |
 ## Greedy
 |  |
