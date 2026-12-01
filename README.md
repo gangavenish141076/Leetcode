@@ -92,6 +92,7 @@
 | [0058-length-of-last-word](https://github.com/gangavenish141076/Leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/gangavenish141076/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/gangavenish141076/Leetcode/tree/master/0072-edit-distance) |
+| [0125-valid-palindrome](https://github.com/gangavenish141076/Leetcode/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/gangavenish141076/Leetcode/tree/master/0179-largest-number) |
 ## Divide and Conquer
 |  |
@@ -121,6 +122,7 @@
 | [0075-sort-colors](https://github.com/gangavenish141076/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/gangavenish141076/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/gangavenish141076/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/gangavenish141076/Leetcode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/gangavenish141076/Leetcode/tree/master/0189-rotate-array) |
 | [1089-duplicate-zeros](https://github.com/gangavenish141076/Leetcode/tree/master/1089-duplicate-zeros) |
 ## Binary Search
