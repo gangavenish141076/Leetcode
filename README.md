@@ -289,6 +289,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/gangavenish141076/Leetcode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/gangavenish141076/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/gangavenish141076/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/gangavenish141076/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/gangavenish141076/Leetcode/tree/master/0321-create-maximum-number) |
@@ -414,6 +415,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/gangavenish141076/Leetcode/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/gangavenish141076/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0705-design-hashset](https://github.com/gangavenish141076/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gangavenish141076/Leetcode/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -421,4 +423,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/gangavenish141076/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/gangavenish141076/Leetcode/tree/master/0706-design-hashmap) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/gangavenish141076/Leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
