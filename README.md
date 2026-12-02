@@ -281,6 +281,7 @@
 | [0032-longest-valid-parentheses](https://github.com/gangavenish141076/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/gangavenish141076/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/gangavenish141076/Leetcode/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/gangavenish141076/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/gangavenish141076/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0445-add-two-numbers-ii](https://github.com/gangavenish141076/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -327,14 +328,17 @@
 ## Tree
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gangavenish141076/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/gangavenish141076/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Sliding Window
 |  |
