@@ -140,6 +140,7 @@
 | [0318-maximum-product-of-word-lengths](https://github.com/gangavenish141076/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0344-reverse-string](https://github.com/gangavenish141076/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/gangavenish141076/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0394-decode-string](https://github.com/gangavenish141076/Leetcode/tree/master/0394-decode-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/gangavenish141076/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/gangavenish141076/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/gangavenish141076/Leetcode/tree/master/1154-day-of-the-year) |
@@ -290,6 +291,7 @@
 | [0234-palindrome-linked-list](https://github.com/gangavenish141076/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/gangavenish141076/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/gangavenish141076/Leetcode/tree/master/0321-create-maximum-number) |
+| [0394-decode-string](https://github.com/gangavenish141076/Leetcode/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/gangavenish141076/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1598-crawler-log-folder](https://github.com/gangavenish141076/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
@@ -327,6 +329,7 @@
 | [0206-reverse-linked-list](https://github.com/gangavenish141076/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/gangavenish141076/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/gangavenish141076/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+| [0394-decode-string](https://github.com/gangavenish141076/Leetcode/tree/master/0394-decode-string) |
 ## Memoization
 |  |
 | ------- |
