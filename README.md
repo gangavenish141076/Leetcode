@@ -44,6 +44,7 @@
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/gangavenish141076/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1184-distance-between-bus-stops](https://github.com/gangavenish141076/Leetcode/tree/master/1184-distance-between-bus-stops) |
 | [1207-unique-number-of-occurrences](https://github.com/gangavenish141076/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1480-running-sum-of-1d-array](https://github.com/gangavenish141076/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1598-crawler-log-folder](https://github.com/gangavenish141076/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Backtracking
 |  |
@@ -444,4 +445,8 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/gangavenish141076/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/gangavenish141076/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/gangavenish141076/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
